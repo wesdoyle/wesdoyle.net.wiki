@@ -1,0 +1,2 @@
+- thoughts regarding Bostrom's Superintelligence
+- measuring `process_time` in Python3
